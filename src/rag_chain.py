@@ -7,8 +7,8 @@ from retriever import get_retriever
 def create_rag_chain():
     retriever = get_retriever()
 
-    # Load your LLM
-    llm = Ollama(model="llama3")  # Or use OpenAI(model="gpt-4o")
+
+    llm = Ollama(model="llama3")
 
     template = """
     You are an assistant answering based on RBI documents.
